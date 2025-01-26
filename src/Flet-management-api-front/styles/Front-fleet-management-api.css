@@ -1,0 +1,139 @@
+
+/* E2E2E2 cajones
+botones E2E2E2 */
+
+h1,h2,h3{
+    margin: 0;
+    padding: 0;
+    
+}
+.container-CajaForm{
+    display: flex;
+    /* background-color: red; */
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0 20px 0;
+    gap: 10px;
+}
+
+.box-form{
+    background-color: #E2E2E2;
+    padding: 20px;
+    border: none;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    max-width: 300px;
+}
+.box-form h2{
+    color: black;
+}
+
+.form-field{
+    /* background-color: aqua; */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+
+}
+.form-field input{
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+}
+.form-button{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.form-button button{
+    height: 30px;
+    border: none;
+    width: 200px;
+    background-color: #25e882;
+    border-radius: 15px;
+}
+
+.form-button button:hover{
+    background-color: #1e9c5b;
+}
+
+/* -------------------------------- Taxis Get ------------------------------- */
+.container-data{
+    background-color: rgb(0, 71, 88);
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+}
+.box-data{
+    /* min-width: 200px; */
+    /* max-width: 400px; */
+    
+    /* background-color: red; */
+    display: flex;
+    
+    /* border: 1px solid white; */
+    /* padding: 5px; */
+}
+.box-data p {
+    border: 1px solid white;    
+    margin: 0;
+    padding: 5px 10px;
+    flex: 1 1 150px;
+}
+.box-data:nth-child(odd){
+    background-color: #3d3d3d;
+}
+.box-data:nth-child(even){
+    background-color: rgb(100, 100, 100);
+}
+
+/* POner Borde redondeado a las cajas primers */
+.box-data:first-child p:first-child{
+    border-top-left-radius: 10px;
+}
+.box-data:first-child p:last-child{
+
+  border-top-right-radius: 10px;
+}
+/* Poner borde redondeado a los de abajo */
+
+.box-data:last-child p:first-child{
+    border-bottom-left-radius: 10px;
+
+}
+.box-data:last-child p:nth-child(2){
+
+  border-bottom-right-radius: 10px;
+}
+
+.container-get{
+    margin: 0 10px 0 10px;
+    border:none;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    margin: 15px 0 15px 0;
+}
+.container-getTaxis{
+    background-color: rgb(72,79,100);
+}
+.container-getTrajectories{
+    background-color: rgb(117, 95, 128);
+}
+.container-getUsers{
+    background-color: rgb(95, 128, 125);
+}
+
+.h2-Get{
+    font-size: 33px;
+    color: #fdfdfd;
+    margin: 15px;
+}
